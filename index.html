@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Mesa Dorada - Restaurante con experiencia culinaria excepcional. Desayunos, platillos y entregas a domicilio.">
+    <title>La Mesa Dorada | Restaurante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header" id="inicio">
+
+        <img class="bg" src="imagenes/bg.png" alt="fondo decorativo">
+        <div class="menu container">
+            <a href="#inicio" class="logo">La Mesa Dorada</a>
+            <input type="checkbox" id="menu">
+            <label for="menu">
+                <img src="imagenes/menu.png" class="menu-icono" alt="abrir menú">
+            </label>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#desayunos">Desayunos</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#menu-productos">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div>
+                <ul>
+                    <li class="submenu">
+                        <img src="imagenes/car.svg" id="img-carrito" alt="carrito de compras">
+                        <span id="contador-carrito" class="contador-carrito">0</span>
+                        <div id="carrito">
+                            <table id="lista-carrito">
+                                <thead>
+                                    <tr>
+                                        <th>Imagen</th>
+                                        <th>Nombre</th>
+                                        <th>Precio</th>
+                                        <th>Cantidad</th>
+                                        <th>Total</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="carrito-body">
+                                </tbody>
+                            </table>
+                            <p id="carrito-vacio-msg">Tu carrito está vacío</p>
+                            <div class="carrito-resumen">
+                                <span>Total:</span>
+                                <span id="carrito-total">$0</span>
+                            </div>
+                            <a href="#" id="vaciar-carrito" class="btn-3">Vaciar Carrito</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="header-content container">
+
+            <div class="header-txt">
+                <h1><span>Bienvenido</span> disfruta de nuestros platillos</h1>
+                <p>En La Mesa Dorada nos enorgullece ofrecer una experiencia culinaria excepcional que deleitará
+                    tus sentidos. Desde el primer bocado hasta el último sorbo, cada plato está cuidadosamente preparado
+                    con ingredientes frescos y de alta calidad. Nuestro menú variado combina sabores tradicionales con
+                    toques innovadores, asegurando que haya algo para todos los gustos. Ya sea que estés buscando un
+                    lugar acogedor para una cena romántica, una reunión familiar o simplemente quieras disfrutar de una
+                    comida deliciosa, nuestro restaurante es el destino perfecto. Ven y descubre por qué nuestros
+                    clientes nos eligen una y otra vez para satisfacer su apetito y crear recuerdos inolvidables.</p>
+
+                <a href="#nosotros" class="btn-1">Información</a>
+            </div>
+            <div class="header-img">
+                <img src="imagenes/pl-1.png" alt="platillo destacado">
+            </div>
+        </div>
+
+    </header>
+
+
+
+    <section class="breakfast container" id="desayunos">
+
+        <h2>Desayunos</h2>
+        <p>Horarios de atención: 7:00 AM - 12:00 PM</p>
+
+        <div class="breakfast-content">
+
+            <div class="breakfast-1">
+                <img src="imagenes/b1.png" alt="Chilaquiles Verdes">
+                <h3>Chilaquiles Verdes</h3>
+            </div>
+
+            <div class="breakfast-1">
+                <img src="imagenes/b2.png" alt="Hot Cakes con Fruta">
+                <h3>Hot Cakes con Fruta</h3>
+            </div>
+
+            <div class="breakfast-1">
+                <img src="imagenes/b3.png" alt="Omelette de la Casa">
+                <h3>Omelette de la Casa</h3>
+            </div>
+
+            <div class="breakfast-1">
+                <img src="imagenes/b4.png" alt="Huevos Rancheros">
+                <h3>Huevos Rancheros</h3>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="info" id="nosotros">
+
+        <img class="bg-2" src="imagenes/bg-2.png" alt="">
+        <div class="info-content container">
+
+            <div class="info-img">
+                <img src="imagenes/breakfast.png" alt="La mejor experiencia culinaria">
+            </div>
+
+            <div class="info-txt">
+                <h2>La mejor experiencia culinaria</h2>
+                <p>Nos enorgullece ofrecer una experiencia culinaria excepcional que deleitará tus sentidos. Desde el
+                    primer bocado hasta el último sorbo, cada plato está cuidadosamente preparado con ingredientes
+                    frescos y de alta calidad.</p>
+                <a href="#menu-productos" class="btn-1">Información</a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <main class="products container" id="menu-productos">
+
+        <h2>Nuestro Menú</h2>
+
+        <div class="box-container" id="lista-1">
+
+            <div class="box">
+                <img src="imagenes/pla1.png" alt="Pasta Alfredo">
+                <div class="product-txt">
+                    <h3>Pasta Alfredo</h3>
+                    <p>Pasta cremosa con salsa alfredo casera y un toque de parmesano.</p>
+                    <p class="price">$180</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="1">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="imagenes/pla2.png" alt="Ensalada César">
+                <div class="product-txt">
+                    <h3>Ensalada César</h3>
+                    <p>Lechuga fresca, crutones, parmesano y aderezo césar tradicional.</p>
+                    <p class="price">$120</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="2">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="imagenes/pla3.png" alt="Pizza Artesanal">
+                <div class="product-txt">
+                    <h3>Pizza Artesanal</h3>
+                    <p>Masa artesanal horneada con ingredientes frescos y queso mozzarella.</p>
+                    <p class="price">$220</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="3">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="imagenes/pla4.png" alt="Filete a la Parrilla">
+                <div class="product-txt">
+                    <h3>Filete a la Parrilla</h3>
+                    <p>Corte jugoso a la parrilla acompañado de vegetales de temporada.</p>
+                    <p class="price">$280</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="4">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="imagenes/pla1.png" alt="Tacos Gourmet">
+                <div class="product-txt">
+                    <h3>Tacos Gourmet</h3>
+                    <p>Tacos con guisos de la casa y salsas artesanales.</p>
+                    <p class="price">$150</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="5">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="imagenes/pla2.png" alt="Sopa de Tortilla">
+                <div class="product-txt">
+                    <h3>Sopa de Tortilla</h3>
+                    <p>Caldo de jitomate con tortilla crujiente, aguacate y queso.</p>
+                    <p class="price">$110</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="6">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="imagenes/pla3.png" alt="Hamburguesa Gourmet">
+                <div class="product-txt">
+                    <h3>Hamburguesa Gourmet</h3>
+                    <p>Carne 100% de res, queso gratinado y pan artesanal.</p>
+                    <p class="price">$190</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="7">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="imagenes/pla4.png" alt="Risotto de Hongos">
+                <div class="product-txt">
+                    <h3>Risotto de Hongos</h3>
+                    <p>Arroz cremoso con mezcla de hongos y parmesano.</p>
+                    <p class="price">$210</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="8">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box oculto">
+                <img src="imagenes/pla1.png" alt="Camarones al Ajillo">
+                <div class="product-txt">
+                    <h3>Camarones al Ajillo</h3>
+                    <p>Camarones salteados en aceite de oliva, ajo y chile de árbol.</p>
+                    <p class="price">$260</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="9">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box oculto">
+                <img src="imagenes/pla2.png" alt="Costillas BBQ">
+                <div class="product-txt">
+                    <h3>Costillas BBQ</h3>
+                    <p>Costillas glaseadas en salsa BBQ casera, cocción lenta.</p>
+                    <p class="price">$240</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="10">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box oculto">
+                <img src="imagenes/pla3.png" alt="Lasaña de la Casa">
+                <div class="product-txt">
+                    <h3>Lasaña de la Casa</h3>
+                    <p>Capas de pasta, carne y bechamel horneadas al gratín.</p>
+                    <p class="price">$200</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="11">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box oculto">
+                <img src="imagenes/pla4.png" alt="Ceviche de Pescado">
+                <div class="product-txt">
+                    <h3>Ceviche de Pescado</h3>
+                    <p>Pescado fresco marinado en limón con pico de gallo.</p>
+                    <p class="price">$230</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="12">Agregar al carrito</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="btn-2" id="load-more">Cargar más productos</div>
+
+    </main>
+
+
+
+    <section class="app container">
+
+        <div class="app-txt">
+
+            <h2>Descarga nuestra app de manera gratuita</h2>
+            <p>Disponible en iOS y Android</p>
+            <div class="descarga">
+                <a href="#"><img src="imagenes/store1.png" alt="Descargar en App Store"></a>
+                <a href="#"><img src="imagenes/store2.png" alt="Descargar en Google Play"></a>
+            </div>
+
+        </div>
+
+        <div class="app-img">
+            <img src="imagenes/app.png" alt="Vista previa de la app">
+        </div>
+
+    </section>
+
+
+    <section class="contacto container" id="contacto">
+
+        <h2>Contáctanos</h2>
+        <p>¿Tienes dudas, comentarios o quieres hacer una reservación? Escríbenos.</p>
+
+        <div class="contacto-content">
+
+            <form class="contacto-form" id="form-contacto">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+
+                <button type="submit" class="btn-1">Enviar mensaje</button>
+                <p id="form-confirmacion" class="form-confirmacion"></p>
+            </form>
+
+            <div class="contacto-info">
+                <h3>Información de contacto</h3>
+                <p><strong>Dirección:</strong> Av. Principal 123, Colonia Centro, Ciudad de México</p>
+                <p><strong>Teléfono:</strong> +52 55 1234 5678</p>
+                <p><strong>Correo:</strong> contacto@lamesadorada.com</p>
+                <p><strong>Horario:</strong> Lunes a Viernes 7:00 AM - 10:00 PM<br>Sábado y Domingo 8:00 AM - 11:00 PM</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="footer">
+
+        <div class="footer-content container">
+
+            <div class="link">
+                <h3>La Mesa Dorada</h3>
+                <p>Experiencia culinaria excepcional con ingredientes frescos y de alta calidad, todos los días.</p>
+            </div>
+
+            <div class="link">
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#desayunos">Desayunos</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#menu-productos">Menú</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="link">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Av. Principal 123, CDMX</li>
+                    <li>+52 55 1234 5678</li>
+                    <li>contacto@lamesadorada.com</li>
+                </ul>
+            </div>
+
+            <div class="link">
+                <h3>Síguenos</h3>
+                <ul>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 La Mesa Dorada. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
